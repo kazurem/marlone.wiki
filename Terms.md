@@ -1,22 +1,6 @@
 # Term Index
 This is the file which will be used to keep track of all the terms I encounter while working on this project. It will be updated as I keep learning.
-1. [Metaheuristics](#metaheuristics)
-2. [Holonomic Constraint](#holonomic-constraint)
-3. [Hardware Acceleration](#hardware-acceleration)
-4. [On-Policy Reinforcement Learning](#on-policy-reinforcement-learning)
-5. [Off-Policy Reinforcement Learning](#off-policy-reinforcement-learning)
-6. [Rollout](#rollout)
-7. [SARSA](#sarsa)
-8. [Q-Learning](#q-learning)
-9. [Temporal Difference Learning](#temporal-difference-learning)
-10. [Model-Free Learning](#model-free-learning)
-11. [Bellmans Equation](#bellmans-equation)
-12. [Markov Decision Processess](#markov-decision-processes)
-13. [Proximal Policy Optimization (PPO)](#proximal-policy-optimization-ppo)
-14. [Multi Agent Proximal Policy Optimization (MAPPO)](#multi-agent-proximal-policy-optimization-mappo)
-15. [Dynamic Programming](#dynamic-programming)
-16. [Monte Carlo Methods](#monte-carlo-methods)
-## Terms
+  
 ### Metaheuristics  
 A metaheuristic is a higher-level procedure or heuristic designed to find, generate, tune, or select a heuristic (partial search algorithm) that may provide a sufficiently good solution to an optimization problem or a machine learning problem, especially with incomplete or imperfect information or limited computation capacity. [Wikipedia](https://en.wikipedia.org/wiki/Metaheuristic) 
    

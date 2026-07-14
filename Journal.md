@@ -15,3 +15,19 @@ Many multi-robot coordination problems can be solved optimally by exact algorith
 2. Make a target which agents will try to find.
 3. Make a reward function which takes into account time taken and area coverage.
 4. Integrate already made MARL algorithms into VMAS.
+## 14 July, 2026
+### What I did
+- Read [Simulation and Training in VMAS and BenchMARL](https://colab.research.google.com/github/proroklab/VectorizedMultiAgentSimulator/blob/main/notebooks/Simulation_and_training_in_VMAS_and_BenchMARL.ipynb). I realized how hard this project can actually be:).
+- Added PEAS description to main branch's README.
+- Added lidar sensors to agents.
+- Added target (green color).
+
+### Some thoughts
+So I decided to move the time-varying vector field part for the future. I should probably focus more on agents, obstacles and refining the basic model of the world first.  
+I also found out about [Wandb](https://wandb.ai/site/), which could be extremely useful in managing experiments on different algorithms and environments.
+
+### A Todo for tomorrow:
+- Add distance to goal sense to agent. (Wait... shouldn't this also be a kind of sensor which should be included in PEAS description?)
+- Update `observations()` function to return lidar sensor data and distance from goal.
+- Add different size and shape obstacles for diversity.
+- Add battery functionality to agent.

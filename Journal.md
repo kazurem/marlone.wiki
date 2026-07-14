@@ -24,7 +24,8 @@ Many multi-robot coordination problems can be solved optimally by exact algorith
 
 ### Some thoughts
 So I decided to move the time-varying vector field part for the future. I should probably focus more on agents, obstacles and refining the basic model of the world first.  
-I also found out about [Wandb](https://wandb.ai/site/), which could be extremely useful in managing experiments on different algorithms and environments.
+I also found out about [Wandb](https://wandb.ai/site/), which could be extremely useful in managing experiments on different algorithms and environments.  
+I am removing the integration with MARL algorithms todo for now since I'll focus on it after the environment is done. The same is the case with the reward function.
 
 ### A Todo for tomorrow:
 - Add distance to goal sense to agent. (Wait... shouldn't this also be a kind of sensor which should be included in PEAS description?)

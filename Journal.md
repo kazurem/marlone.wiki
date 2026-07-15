@@ -23,12 +23,56 @@ Many multi-robot coordination problems can be solved optimally by exact algorith
 - Added target (green color).
 
 ### Some thoughts
-So I decided to move the time-varying vector field part for the future. I should probably focus more on agents, obstacles and refining the basic model of the world first.  
-I also found out about [Wandb](https://wandb.ai/site/), which could be extremely useful in managing experiments on different algorithms and environments.  
-I am removing the integration with MARL algorithms todo for now since I'll focus on it after the environment is done. The same is the case with the reward function.
+- So I decided to move the time-varying vector field part for the future. I should probably focus more on agents, obstacles and refining the basic model of the world first.  
+- I found out about [Wandb](https://wandb.ai/site/), which could be extremely useful in managing experiments on different algorithms and environments.  
+- I am removing the integration with MARL algorithms todo for now since I'll focus on it after the environment is done. The same is the case with the reward function.
 
-### A Todo for tomorrow:
+### A Todo for tomorrow
 - Add distance to goal sense to agent. (Wait... shouldn't this also be a kind of sensor which should be included in PEAS description?)
 - Update `observations()` function to return lidar sensor data and distance from goal.
 - Add different size and shape obstacles for diversity.
 - Add battery functionality to agent.
+
+## 15 July, 2026
+### What I did:
+- Add wind vector field visualization.
+- Add battery to agent.
+
+### Some thoughts
+- Pygame suddenly decided to be a pain by the giving me a `partial initialization error` for no apparent reason at all. The library I used for gif creation ([moviepy](https://pypi.org/project/moviepy/)) depeneded on Pygame. After spending 1.5 hour trying to find what the problem was, I just decided to move from moviepy to [imageio](https://github.com/imageio/imageio).
+- I learnt you can just... give python objects attributes their classes have not defined
+```python
+class Example:
+   pass
+
+ex1 = Example()
+ex1.x = 1 # not an error
+ex1.y = 3 # not an error
+print(ex1.x, ex1.y) # Output: 1 3
+```
+- In VMAS, the `process_action` method seems to run first, then the `pre_step` method. Once the simulation has been stepped, the `post_step` method is called. The actions can be preprocessed in the `process_action` function. Through those actions, the forces will be calculated, which will then be used to step the environment forward. This action to force conversion can be seen in [VMAS/dynamics](https://github.com/proroklab/VectorizedMultiAgentSimulator/tree/main/vmas/simulator/dynamics)
+
+### Todo for tomorrow
+- Refactor code such that each function is in a cell of it's own. Like this:
+```python
+# ============================== Cell 1 ==============================
+class WindNavScenario(BaseScenario):
+    def make_world(self, batch_dim, device):
+        pass
+    def reset_world_at(self, env_index):
+        pass
+
+# ============================== Cell 2 ==============================
+def make_world(self, batch_dim, device):
+    pass
+WindNavScenario.make_world = make_world
+
+# ============================== Cell 3 ==============================
+def reset_world_at(self, env_index):
+    pass
+WindNavScenario.reset_world_at = reset_world_at
+```
+- Make the wind related utilities (calculation and visuzalization) less duplicated and more modularized.
+- I added the behavior that the drones drift with the wind once they stop moving on their own. I should probably add a toggle for it which makes it easy to turn this behavior on and off.
+- Maybe change the name of the scenario class?
+- Add markdown cells for more explaination.

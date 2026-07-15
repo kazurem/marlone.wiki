@@ -76,3 +76,5 @@ WindNavScenario.reset_world_at = reset_world_at
 - I added the behavior that the drones drift with the wind once they stop moving on their own. I should probably add a toggle for it which makes it easy to turn this behavior on and off.
 - Maybe change the name of the scenario class?
 - Add markdown cells for more explaination.
+- Add previously not completed todos to queue.
+- Make a plan for the upcoming 4 days. I want to focus heavily on theory for the first three days and pytorch on the fourth day.

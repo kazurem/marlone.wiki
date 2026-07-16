@@ -1,0 +1,2 @@
+- Update observations() function to return lidar sensor data.
+- Add different size and shape obstacles for diversity.

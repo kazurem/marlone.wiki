@@ -85,6 +85,7 @@ WindNavScenario.reset_world_at = reset_world_at
 
 ### Some thoughts
 - It seems `agent.action.u` is the force enacted by the agent itself while the `agent.state.force` is the net force.
+- The distance from goal won't be used to take actions, it will only be used to simulate the target detection behavior.
 
 ### A todo for tomorrow
 - Use `agent.action.u` instead of `agent.state.force` for calculating battery drainage.

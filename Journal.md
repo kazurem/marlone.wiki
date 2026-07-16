@@ -78,3 +78,15 @@ WindNavScenario.reset_world_at = reset_world_at
 - Add markdown cells for more explaination.
 - Add previously not completed todos to queue.
 - Make a plan for the upcoming 4 days. I want to focus heavily on theory for the first three days and pytorch on the fourth day.
+
+## 16 July, 2026
+### What I did
+- Reorganize and refactor the notebook by makeing markdown cells and seperating the methods into individual cells.
+
+### Some thoughts
+- It seems `agent.action.u` is the force enacted by the agent itself while the `agent.state.force` is the net force.
+
+### A todo for tomorrow
+- Use `agent.action.u` instead of `agent.state.force` for calculating battery drainage.
+- Remove drone drift when drone have no battery left.
+- Remove duplication from wind related utlities.

@@ -91,3 +91,12 @@ WindNavScenario.reset_world_at = reset_world_at
 - Use `agent.action.u` instead of `agent.state.force` for calculating battery drainage.
 - Remove drone drift when drone have no battery left.
 - Remove duplication from wind related utlities.
+
+## 17 July, 2026
+### What I did
+- Completed all the todos
+- Added a time varying vector field
+- Added color to the wind vectors (red for high magnitude and blue for low magnitude)
+
+### Todo for tomorrow
+- Think through the whole workflow again.

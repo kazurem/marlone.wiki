@@ -100,3 +100,7 @@ WindNavScenario.reset_world_at = reset_world_at
 
 ### Todo for tomorrow
 - Think through the whole workflow again.
+
+## 18 July, 2026
+### What I did
+- Nothing

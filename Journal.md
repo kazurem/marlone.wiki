@@ -109,7 +109,7 @@ WindNavScenario.reset_world_at = reset_world_at
 ### What I did
 - Nothing
 
-### 20 July, 2026
+## 20 July, 2026
 ### What I did
 - Learnt the basics of pytorch through [this](https://docs.pytorch.org/tutorials/beginner/basics/intro.html). I coded the basic example they provide there.
 

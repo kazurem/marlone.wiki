@@ -104,3 +104,14 @@ WindNavScenario.reset_world_at = reset_world_at
 ## 18 July, 2026
 ### What I did
 - Nothing
+
+## 19 July, 2026
+### What I did
+- Nothing
+
+### 20 July, 2026
+### What I did
+- Learnt the basics of pytorch through [this](https://docs.pytorch.org/tutorials/beginner/basics/intro.html). I coded the basic example they provide there.
+
+### Todo for tomorrow
+- Learn more about pytorch. This includes experimentation, reading open source code and some basic projects.

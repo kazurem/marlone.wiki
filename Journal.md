@@ -120,21 +120,21 @@ WindNavScenario.reset_world_at = reset_world_at
 ### What I did
 - Nothing
 
-### 22 July, 2026
+## 22 July, 2026
 ### What I did
 - Read [PPO Algorithm Paper](https://arxiv.org/abs/1707.06347) and [REINFORCE Algorithm](https://cs229.stanford.edu/notes2020fall/notes2020fall/cs229-notes14.pdf).
 
 ### Some thoughts
 - The papers gave me some needed exposure to the reinforcement learning field but to be honest, I understood only 20-40%.
 
-### 23 July, 2026
+## 23 July, 2026
 ### What I did
 - Nothing
 
-### 24 July, 2026
+## 24 July, 2026
 ### What I did
 - Nothing
 
-### 25 July, 2026
+## 25 July, 2026
 ### What I did
 - Nothing

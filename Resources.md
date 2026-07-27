@@ -53,3 +53,7 @@ Collection of MARL papers
 ### [MDPI: Multi UAV Cooperative Tracking and Searching](https://www.mdpi.com/2076-3417/13/21/11905)
 ### [Wandb](https://wandb.ai/site/)
 Something I learned about while reading VMAS tutorials. It is basically a logger which also allows for beautiful plots. It can help track and log model training, evaluation, and other parts of the pipeline.
+### [RL Handbook](https://rl-handbook.com/)
+Good reference material
+### [OpenAI Spinning Up](https://spinningup.openai.com/en/latest/index.html)
+Another good reference material

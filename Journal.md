@@ -155,6 +155,7 @@ WindNavScenario.reset_world_at = reset_world_at
 - The dots are starting to connect. I was previously having difficulty making connections between topics since the topics themselves hadn't settled properly in the mind. This was the reason I was reading papers far above the level of my own understanding: so that I could get more exposure to the terminologies, concepts and the various contexts in which they are used. This helped in cementing the concepts.
 - For now only the basic understanding of the algorithms and the field has been achieved. Implementing these algorithms will further deepen the understanding. All of these algorithms are not that different from each other so implementing one of them will make implementing others easier.
 - I should probably play around with already made environments and try to use various algorithms to solve those environments. This will not only give me experience with pytorch but also intricacies of the algorithms.
+- This week I should just focus on the algorithms and the theory. Play around with environments and algorithms.
 
 ### Todo for tomorrow
 - Implement Monte-Carlo and SARSA. Play around with them.

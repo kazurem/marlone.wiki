@@ -101,14 +101,6 @@ WindNavScenario.reset_world_at = reset_world_at
 ### Todo for tomorrow
 - Think through the whole workflow again.
 
-## 18 July, 2026
-### What I did
-- Nothing
-
-## 19 July, 2026
-### What I did
-- Nothing
-
 ## 20 July, 2026
 ### What I did
 - Learnt the basics of pytorch through [this](https://docs.pytorch.org/tutorials/beginner/basics/intro.html). I coded the basic example they provide there.
@@ -116,28 +108,12 @@ WindNavScenario.reset_world_at = reset_world_at
 ### Todo for tomorrow
 - Learn more about pytorch. This includes experimentation, reading open source code and some basic projects.
 
-## 21 July, 2026
-### What I did
-- Nothing
-
 ## 22 July, 2026
 ### What I did
 - Read [PPO Algorithm Paper](https://arxiv.org/abs/1707.06347) and [REINFORCE Algorithm](https://cs229.stanford.edu/notes2020fall/notes2020fall/cs229-notes14.pdf).
 
 ### Some thoughts
 - The papers gave me some needed exposure to the reinforcement learning field but to be honest, I understood only 20-40%.
-
-## 23 July, 2026
-### What I did
-- Nothing
-
-## 24 July, 2026
-### What I did
-- Nothing
-
-## 25 July, 2026
-### What I did
-- Nothing
 
 ## 26 July, 2026
 ### What I did
@@ -156,6 +132,7 @@ WindNavScenario.reset_world_at = reset_world_at
 - For now only the basic understanding of the algorithms and the field has been achieved. Implementing these algorithms will further deepen the understanding. All of these algorithms are not that different from each other so implementing one of them will make implementing others easier.
 - I should probably play around with already made environments and try to use various algorithms to solve those environments. This will not only give me experience with pytorch but also intricacies of the algorithms.
 - This week I should just focus on the algorithms and the theory. Play around with environments and algorithms.
+- When learning about an algorithm, learn the theory, implement it, play around with it, study disadvantages and advantages, assumptions, variants.
 
 ### Todo for tomorrow
 - Implement Monte-Carlo and SARSA. Play around with them.

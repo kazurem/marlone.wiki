@@ -82,10 +82,66 @@ $$
 # Algorithms
 ## Using Action-Value Function
 ### Monte-Carlo
+A model-free algorithm which learns the rules of the games by playing it many times. After each episode, the value function is refined to better match the observed state-action-return pairs. After each episode, the value function estimates for each state-action pair will be adjusted to be closer to the observed returns.
+
+$$
+Q_{\pi}(s, a) \Leftarrow Q_{\pi}(s, a) + \alpha(ObservedReturn(s, a) - Q_{\pi}(s, a))
+$$
+
+```
+curr <- start_cell
+for i in N episodes
+  for j in M actions
+    action <- choose_action(curr, goal, Q, epsilon)
+    curr <- curr + action
+    if curr is not goal
+      reward <- -1
+    else if
+      reward <- 0
+    append (state, action, reward) to trajectories[i]
+
+  calculate_return(trajectories[i])
+  for each state-action key in Q, update value as such
+    Q[state-action] = alpha * (trajectories[i]["returns"] - Q[state-action])
+```
+#### Disadvantages:
+- Very sample inefficient
+- Policy updates only after the episodes ends. This means this algo is slow if episodes are long. It will not even work if episodes don't end.
+#### Advantages:
+- Very simple and intuitive
+- Model-Free
+
 ### SARSA
+Uses temporal-difference to fix disadvantages of Monte-Carlo method. Makes return estimates of a state-action pair match return estimates of later state-action pairs.
+
+$$
+Q(s, a) \Leftarrow Q(s, a) + \alpha (r_t + \gamma Q(s_{t+1}, a_{t+1}) - Q(s, a))
+$$
+
 ### Expected SARSA
+Same as SARSA but averages the estimates of the next state over all actions.
+
+$$
+Q(s, a) \Leftarrow Q(s, a) + \alpha (r_t + \gamma \sum_{a} \pi(a | s_{t+1}) Q(s_{t+1}, a) - Q(s, a))
+$$
+
 ### Q-Learning
+Same as SARSA but chooses the state-action pair which results in the best estimate as a target to move towards.
+
+$$
+Q(s, a) \Leftarrow Q(s, a) + \alpha (r_t + \gamma \max_{a}Q(s_{t+1}, a) - Q(s, a))
+$$
+
 ### Deep Q Networks (DQN)
+Allows for continuous actions and states. Uses Neural Networks to approximate $Q$.
+
+<img width="907" height="427" alt="image" src="https://github.com/user-attachments/assets/aa669c12-5d4a-4acc-8f8c-748f9b483427" />
 
 ## Policy Gradient With Value Function
 ## Policy Gradient
+
+## Unorganized notes
+1. The circular dependency between value function and policy (policy choose max value estimate and value function uses policy to take actions) causes the policy to improve as value function improves.
+2. Value function tells us how good a action is given a state. Initially, this estimate is wrong but it improves and the values average out as more and more episodes are completed. $Q_{\pi}$ converges to $Q_*$, the optimal policy.
+3. Policy gradient method change the policy directly (directly change the probabilities) while methods using only value functions take the circular dependence talked above to improve the policy indirectly.
+4. The policy gradient methods try to maximize an objective function while using value functions to indicate goodness of an action. This is in contrast with only using action-value function, where we use generalized policy iteration (circular dependency) to indirectly improve the policy.

@@ -1,2 +1,6 @@
 - Update observations() function to return lidar sensor data.
 - Add different size and shape obstacles for diversity.
+- Add a communication method between drones for a more efficient search. If there is an obstacle between two drones, they can't communicate. The communication will happen in burst (Each communication attempt incurs a cost - decay of battery).
+- Compare the runs where drones were communication against when they were not. See if the search was more efficient or not.
+- Try atleast 2 algorithms to train the agents. Maybe MAPPO and MADDPG. Compare performance.
+- Use wandb to log the results (LOW PRIORITY)

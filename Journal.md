@@ -136,3 +136,22 @@ WindNavScenario.reset_world_at = reset_world_at
 
 ### Todo for tomorrow
 - Implement Monte-Carlo and SARSA. Play around with them.
+
+## 28 July, 2026
+### What I did
+- Implemented [Monte Carlo algorithm](https://github.com/kazurem/marlone/wiki/Theory#monte-carlo). The first try failed but the second try succeeded.
+
+### Some thoughts
+- I still haven't eradicated the changing things without a long term plan habit :(
+
+### Todo for tomorrow
+- Implement SARSA and Q-Learning.
+
+## 29 July, 2026
+### What I did
+- Implemented [SARSA](https://github.com/kazurem/marlone/wiki/Theory#sarsa) and [Q-Learning](https://github.com/kazurem/marlone/wiki/Theory#q-learning) algorithms.
+- Added plotting functionality to compare performance.
+
+### Todo for tomorrow
+- Implement DQN
+- Refactor code of Monte Carlo, SARSA and Q-Learning

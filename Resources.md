@@ -38,6 +38,7 @@ Collection of MARL papers
 ### [arXiv: Deep Reinforcement Learning for Swarm Systems](https://arxiv.org/pdf/1807.06613)
 ### [arXiv: Multi-agent Reinforcement Learning: A Comprehensive Survey](https://arxiv.org/pdf/2312.10256)
 ### [Reinforcement Learning: An Introduction by Sutton and Barto](https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf)
+The main book of Reinforcement Learning.
 ### [Youtube: Implementing Deep Learning Papers]( https://www.youtube.com/watch?v=GJJc1t0rtSU)
 ### [Youtube: PyTorch in 1 hour](https://www.youtube.com/watch?v=r1bquDz5GGA)
 ### [Youtube: PyTorch 5 projects](https://www.youtube.com/watch?v=E0bwEAWmVEM)
@@ -53,6 +54,8 @@ Good youtube channel for algorithmic implementations. He even has a series on im
 ### [arXiv: Original DQN Paper](https://arxiv.org/abs/1312.5602)
 ### [arXiv: DDPG Paper: Continuous Actions](https://arxiv.org/abs/1509.02971)
 ### [Notes: REINFORCE algorithm](https://cs229.stanford.edu/notes2020fall/notes2020fall/cs229-notes14.pdf)
+### [RL Handbook](https://rl-handbook.com/)
+Good quick reference material
 
 ### RL Book Solutions:
 [Github](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction)  

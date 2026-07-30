@@ -38,10 +38,22 @@ Model-Free method for iteratively learning State-Value Functions $V(s)$ or State
   
 ### Model-Free Learning
 The agent does not have a model of the environment. It does not have an idea of how the environment will react to an action.  
-  
+
 ### Bellman's Equation
 ### Markov Decision Processes
 ### Proximal Policy Optimization (PPO)
 ### Multi Agent Proximal Policy Optimization (MAPPO)
 ### Dynamic Programming
 ### Monte Carlo Methods
+### Generalized Advantage Estimate
+### Surrogate Objective Functions
+### Policy Gradient Methods
+### Proximal Policy Optimization (PPO)
+### Multi Agent Proximal Policy Optimization (MAPPO)
+### Deep Deterministic Policy Gradient (DDPG)
+### Multi Agent Deep Deterministic Policy Gradient (MADDPG)
+### Deep Q Network (DQN)
+### Target Network
+### Replay Buffer
+### Partially Observable Markov Decision Processes (POMDP)
+### Episode

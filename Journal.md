@@ -160,3 +160,17 @@ WindNavScenario.reset_world_at = reset_world_at
 ### What I did
 - Refactored code of Monte Carlo, SARSA and Q-Learning. Fixed some bugs and added comments.
 - The implementation can be found here [RL algorithms](https://github.com/kazurem/machina-learn/tree/main/RL).
+- Implemented DQN with Replay Buffer and Target Network. Implementation can be found at [this page](https://github.com/kazurem/machina-learn/blob/main/RL/dqn.ipynb).
+- Tested out [wandb](https://wandb.ai/site/).
+### Some thoughts
+- Target networks are copy of main networks and are updated much more slowly than the main networks. This helps keep the target constant for a brief period. This is done to stabilize training.
+- Replay buffers are fixed size memory used store past interactions of the agent with environment. Random fix sized batches are then sampled from this memory to train the main network. This increase sample efficiency (interaction reuse) and reduces variance.
+- DQN are fairly simple to implement as long as you are familiar with Pytorch.
+- I have found that Wandb is quite a useful tool for managing AI/ML/RL experiments. You can run the same algorithm with different configs and then compare the result.
+- For Sat and Sun, I guess I'll do policy gradients. (REINFORCE, TRPO, PPO, DDPG). Next week I'll start MARL algorithms (MAPPO, MADDPG etc)?
+
+### Todo for tomorrow:
+- Play around some more with DQN's. Try to learn about it's variants.
+- Do some cleaning in the Wiki pages.
+- Learn more theory (RL Handbook, videos etc).
+- Read the DQN paper if possible.

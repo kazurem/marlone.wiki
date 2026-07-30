@@ -171,6 +171,9 @@ WindNavScenario.reset_world_at = reset_world_at
 
 ### Todo for tomorrow:
 - Play around some more with DQN's. Try to learn about it's variants.
+- Expand the DQN section in theory wikipage.
+- Expand the Monte Carlo, SARSA, Q-Learning sections in theory wikipage.
+- Refactor DQN code.
 - Do some cleaning in the Wiki pages.
 - Learn more theory (RL Handbook, videos etc).
 - Read the DQN paper if possible.

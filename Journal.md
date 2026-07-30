@@ -1,4 +1,3 @@
-# Journal
 To keep track of daily thoughts regarding project, tasks and todos.
 ## 13 July, 2026
 ### What I did

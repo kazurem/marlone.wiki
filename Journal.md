@@ -155,3 +155,8 @@ WindNavScenario.reset_world_at = reset_world_at
 ### Todo for tomorrow
 - Implement DQN
 - Refactor code of Monte Carlo, SARSA and Q-Learning
+
+## 30 July, 2026
+### What I did
+- Refactored code of Monte Carlo, SARSA and Q-Learning. Fixed some bugs and added comments.
+- The implementation can be found here [RL algorithms](https://github.com/kazurem/machina-learn/tree/main/RL).

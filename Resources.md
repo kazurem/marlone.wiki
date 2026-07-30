@@ -46,7 +46,14 @@ Collection of MARL papers
 ### [Youtube: RL Full ML Course](https://www.youtube.com/watch?v=ELE2_Mftqoc)
 ### [Youtube: Overview of RL](https://www.youtube.com/watch?v=i7q8bISGwMQ)
 ### [arXiv: PPO](https://arxiv.org/abs/1707.06347)
+### [PPO Implementation](https://www.youtube.com/watch?v=hlv79rcHws0)
+### [Youtube: Machine Learning with Phil](https://www.youtube.com/@MachineLearningwithPhil)
+Good youtube channel for algorithmic implementations. He even has a series on implementating papers.
 ### [arXiv: PPO for MARL](https://arxiv.org/pdf/2103.01955)
+### [arXiv: Original DQN Paper](https://arxiv.org/abs/1312.5602)
+### [arXiv: DDPG Paper: Continuous Actions](https://arxiv.org/abs/1509.02971)
+### [Notes: REINFORCE algorithm](https://cs229.stanford.edu/notes2020fall/notes2020fall/cs229-notes14.pdf)
+
 ### RL Book Solutions:
 [Github](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction)  
 [Github]( https://github.com/habanoz/reinforcement-learning-an-introduction)

@@ -176,3 +176,20 @@ WindNavScenario.reset_world_at = reset_world_at
 - Do some cleaning in the Wiki pages.
 - Learn more theory (RL Handbook, videos etc).
 - Read the DQN paper if possible.
+
+## 31 July, 2026
+### What I did
+- Partially read [Double DQN](https://arxiv.org/pdf/1509.06461) and [Dueling DQN](https://arxiv.org/pdf/1511.06581).
+- Implemented **Dueling Double Deep Q Learning Algorithm** using the help of [this](https://www.youtube.com/watch?v=H9uCYnG3LlE) video.
+- Implemented a vanilla dqn. Implementations can be found [here](https://github.com/kazurem/machina-learn/tree/main/RL)
+- Gathered basic knowledge of Policy Gradient Methods like Actor-Critic, DDPG and PPO.
+- Learned about model checkpointing.
+
+### Some thoughts
+- It seems alot of RL papers seem to use the [Atari testbed](https://ale.farama.org/index.html) for evaluating RL algorithms.
+- DQN was a really interesting algorithm. The subsequent papers about Double DQN, Dueling DQN, Noisy DQN and Prioritized Memory Replay improved upon the performance of DQN significantly. The [Rainbow DQN](https://arxiv.org/pdf/1710.02298) paper combined all of these improvements to achieve the highest performance.
+- The math in these papers still somewhat eludes me. It will only become harder with Policy Gradients.
+
+### Todo for tomorrow
+- Study policy gradients. Maybe implement some algorithms like [REINFORCE](https://cs229.stanford.edu/notes2020fall/notes2020fall/cs229-notes14.pdf). Plan is to learn policy graidents till upcoming sunday or monday. PPO and DDPG algorithms are a must to understand.
+- Gotta make a plan regarding improving the implementation of Monte Carlo, SARSA and Q-Learning algorithms. I want to shift their implementation to use numpy.

@@ -78,32 +78,18 @@ Keep track of average return ($G_{t}$) expected when taking a action $a$ in stat
 $$
 Q_{\pi }(s,\ a)
 $$
-
+> How are $Q_{\pi}(s, a)$ and $V_{\pi}(s)$ related?
 # Algorithms
 ## Using Action-Value Function
 ### Monte-Carlo
 A model-free algorithm which learns the rules of the games by playing it many times. After each episode, the value function is refined to better match the observed state-action-return pairs. After each episode, the value function estimates for each state-action pair will be adjusted to be closer to the observed returns.
 
 $$
-Q_{\pi}(s, a) \Leftarrow Q_{\pi}(s, a) + \alpha(ObservedReturn(s, a) - Q_{\pi}(s, a))
+Q_{\pi}(s, a) \Leftarrow Q_{\pi}(s, a) + \alpha(G_t - Q_{\pi}(s, a))
 $$
 
-```
-curr <- start_cell
-for i in N episodes
-  for j in M actions
-    action <- choose_action(curr, goal, Q, epsilon)
-    curr <- curr + action
-    if curr is not goal
-      reward <- -1
-    else if
-      reward <- 0
-    append (state, action, reward) to trajectories[i]
+where $G_t$ is the observed return value.
 
-  calculate_return(trajectories[i])
-  for each state-action key in Q, update value as such
-    Q[state-action] = alpha * (trajectories[i]["returns"] - Q[state-action])
-```
 #### Disadvantages:
 - Very sample inefficient
 - Policy updates only after the episodes ends. This means this algo is slow if episodes are long. It will not even work if episodes don't end.
@@ -133,9 +119,27 @@ Q(s, a) \Leftarrow Q(s, a) + \alpha (r_t + \gamma \max_{a}Q(s_{t+1}, a) - Q(s, a
 $$
 
 ### Deep Q Networks (DQN)
-Allows for continuous actions and states. Uses Neural Networks to approximate $Q$.
+Instead of using a table for $Q_\pi$, DQN uses a neural network. So the $Q$ function can be denoted as $Q_\pi(s, a, \theta)$, where $\theta$ are the parameters of the neural network. This enables the use of continuous state spaces. The target of the neural network is defined as
 
-<img width="907" height="427" alt="image" src="https://github.com/user-attachments/assets/aa669c12-5d4a-4acc-8f8c-748f9b483427" />
+$$
+y^{DQN} = r_t + \gamma max_{a}Q(s_{t+1}, a)
+$$
+
+The neural network will then try to minimize the following loss function.
+
+$$
+L_\theta = E[(y^{DQN} - Q_\pi(s_t, a_t, \theta))^2]
+$$
+
+#### Some tricks to improve performance:
+1. Using something called **Replay Memory Buffer**, we can store the agent's past interactions, and then randomly uniformly sample batches from it to update the neural net. This helps the neural net reduce [Catastrophic Forgetting](https://en.wikipedia.org/wiki/Catastrophic_interference), increase sample reuse and reduce temporal dependence between samples.
+2. A seperate network called a **Target network**, which is a copy of the **online network** (value network), can be used as a stable target for the online network. This is done by only copying the online's network paramters to the target network after fix training intervals. During these intervals, the target network does not change so it can be used as a stable target. This stabilizes training.
+3. **Dueling Neural Networks** is an approach which break main $Q$ network into two networks: a Value network which approximates $V(s)$, and a Advantage function. This helps increase runtime performance of the algorithm and is also much more sample efficient.
+4. **Double Deep Q Network** is an approach which uses a trick to minimize the overestimation caused by the $max$ function in the neural net target $y^{DQN}$.
+
+RainbowDQN uses all of the above tricks and some more to achieve the highest performance. The below image is from the [Main Rainbow DQN paper](https://arxiv.org/abs/1710.02298)
+
+<img width="756" height="706" alt="image" src="https://github.com/user-attachments/assets/736833f7-1563-4722-b719-e386afaa18f3" />
 
 ## Policy Gradient With Value Function
 ## Policy Gradient

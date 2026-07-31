@@ -184,6 +184,7 @@ WindNavScenario.reset_world_at = reset_world_at
 - Implemented a vanilla dqn. Implementations can be found [here](https://github.com/kazurem/machina-learn/tree/main/RL)
 - Gathered basic knowledge of Policy Gradient Methods like Actor-Critic, DDPG and PPO.
 - Learned about model checkpointing.
+- Updated the [DQN Section](https://github.com/kazurem/marlone/wiki/Theory#deep-q-networks-dqn) in [Theory Wiki Page](https://github.com/kazurem/marlone/wiki/Theory).
 
 ### Some thoughts
 - It seems alot of RL papers seem to use the [Atari testbed](https://ale.farama.org/index.html) for evaluating RL algorithms.

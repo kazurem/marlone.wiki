@@ -194,3 +194,24 @@ WindNavScenario.reset_world_at = reset_world_at
 ### Todo for tomorrow
 - Study policy gradients. Maybe implement some algorithms like [REINFORCE](https://cs229.stanford.edu/notes2020fall/notes2020fall/cs229-notes14.pdf). Plan is to learn policy graidents till upcoming sunday or monday. PPO and DDPG algorithms are a must to understand.
 - Gotta make a plan regarding improving the implementation of Monte Carlo, SARSA and Q-Learning algorithms. I want to shift their implementation to use numpy.
+
+## 1 August, 2026
+### What I did
+- Improve and expand the Monte Carlo, SARSA and Q-Learning algorithm sections in [Theory Wikipage](https://github.com/kazurem/marlone/wiki/Theory#algorithms)
+- Added [Policy Gradient Section](https://github.com/kazurem/marlone/wiki/Theory#policy-gradient) and [Limitations of Model-Free Algorithms](https://github.com/kazurem/marlone/wiki/Theory#limitations-of-model-free-algorithms) in Theory WikiPage.
+- Tried to implement [REINFORCE](https://www.geeksforgeeks.org/machine-learning/reinforce-algorithm/) algorithm but failed. I'll try again tomorrow.
+- Found some resources for learning about policy gradient methods.
+
+### Some thoughts
+- For my multi agent cooperative search, I will need Policy Gradient methods since these methods are the only ones which work for both continuous state and action spaces.
+- Handling dimensional mismatches and data types in pytorch is a pain. I have to sit some day and really learn about how to handle them.
+- Debugging reinforcement learning algorithms is hard. It is really hard to figure out why the algorithm might be misbehaving. RL algorithms take really long to learn so the code, evaluate, improve cycle lengthens... decreasing productivity and focus. I have to sit some day and learn about debugging RL problems and algorithms.
+
+### Todo for tomorrow
+- Implement REINFORCE algorithm.
+- Add resources for policy gradient methods in Resources wikipage.
+- Learn about the [Policy Gradient Theorem](https://www.datacamp.com/tutorial/policy-gradient-theorem)
+- Learn about pytorch's autograd.
+- Plan for the upcoming week (papers to read, algos to implement etc).
+- If possible, learn about PPO and TRPO.
+- If possible, learn RL debugging.

@@ -168,8 +168,49 @@ RainbowDQN uses all of the above tricks and some more to achieve the highest per
 
 <img width="756" height="706" alt="image" src="https://github.com/user-attachments/assets/736833f7-1563-4722-b719-e386afaa18f3" />
 
-## Policy Gradient With Value Function
-## Policy Gradient
+# Policy Gradient
+In contrast to value-based methods which learn a value-function to derive a policy, policy-based methods directly learn a policy function $\pi$ that selects actions without consulting a value function. For policy gradient to apply, the policy function $\pi_\theta$ is parameterized by a differentiable parameter θ. The policy function then outputs the probability distribution of actions, if the state is given as argument.  
+For continuous action spaces:
+
+$$
+\int_{a} \pi \left(a|s\right)da=1
+$$
+
+For discrete action spaces:
+
+$$
+\sum_{a} {\pi }_{\theta }\left(a|s\right)=1
+$$
+
+The algorithms which use value functions have clear targets which they try to move towards i.e Minimize the loss between current value and target. For Q-Learning, this target was defined as:
+
+$$
+r_{t}+\gamma \max_{a}{Q_{\pi }\left(s,a\right)}
+$$
+
+But we don’t have this target when we are trying to learn the policy function directly. Targets are necessary for minimization (is this always true?). So instead of minimization, we try to maximize. This supposed thing that we will maximize is called the objective function $J(\pi_\theta)$.
+This function is tells us how well a policy is doing and can be represented in many ways. One simple way to do it would be to set it to the return $G_t$. The problem with this approach is this results in high variance as the return can vary a lot between trajectories. No matter what $J(\pi_\theta)$ is, through the [Policy Gradient Theorem](https://www.datacamp.com/tutorial/policy-gradient-theorem), the final gradient of $J(\pi_\theta)$ usually takes the form
+
+$$
+\nabla_\theta J(\pi_\theta) = E[\sum_{t=0}{\inf} \nabla_\theta ln(\pi_\theta(a_t | s_t)) \psi_t]
+$$
+
+This gradient info is then used to update the parameters $\theta$ of the neural network. The function $\psi_t$ is called the advantage function and informs the gradient update on how much a particular action's probability should be increased or decreased. It can be represented in many different ways ($G_t$, $Q(s, a) - V(s)$, $r_t, etc) but the best and most commonly used is the [Generalized Advantage Estimate](https://arxiv.org/pdf/1506.02438).
+
+## Policy Gradient Theorem
+## Algorithms
+### REINFORCE
+### TRPO
+### PPO
+
+# Limitations of Model-Free Algorithms
+1. Extremely unreliable. With most algorithms, with the same parameters, runs might work half of the time and might not the other half.
+2. Model-Free algorithms are extremely sample inefficient with algorithms taking millions of games to just reach human level performance.
+
+Some solutions are:
+1. Model-Based algorithms used a world model to make learning much efficient and less sample inefficient.
+2. Imitation learning has expert play some games and the model learns from those games.
+3. Inverse reinforcement learning trys to learn the reward function from expert's trajectories and actions, and then learn the policy from that.
 
 ## Unorganized notes
 1. The circular dependency between value function and policy (policy choose max value estimate and value function uses policy to take actions) causes the policy to improve as value function improves.

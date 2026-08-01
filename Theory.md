@@ -78,14 +78,21 @@ Keep track of average return ($G_{t}$) expected when taking a action $a$ in stat
 $$
 Q_{\pi }(s,\ a)
 $$
-> How are $Q_{\pi}(s, a)$ and $V_{\pi}(s)$ related?
+
+## Relationship between $Q$ and $V$
+$V_\pi$ is the average of $Q_\pi$ value over all actions, weighted by the probability of those actions.
+
+$$
+V_\pi(s) = \Sigma_{a \in A} \pi(a | s) Q_\pi(s, a)
+$$
+
 # Algorithms
 ## Using Action-Value Function
 ### Monte-Carlo
 A model-free algorithm which learns the rules of the games by playing it many times. After each episode, the value function is refined to better match the observed state-action-return pairs. After each episode, the value function estimates for each state-action pair will be adjusted to be closer to the observed returns.
 
 $$
-Q_{\pi}(s, a) \Leftarrow Q_{\pi}(s, a) + \alpha(G_t - Q_{\pi}(s, a))
+Q_{\pi}(s_t, a_t) \Leftarrow Q_{\pi}(s_t, a_t) + \alpha(G_t - Q_{\pi}(s_t, a_t))
 $$
 
 where $G_t$ is the observed return value.
@@ -93,16 +100,25 @@ where $G_t$ is the observed return value.
 #### Disadvantages:
 - Very sample inefficient
 - Policy updates only after the episodes ends. This means this algo is slow if episodes are long. It will not even work if episodes don't end.
+- It does not concern itself with how good individual actions are within a episode. If the agent reaches the goal, all the actions taken are evaluated as good, even though some of those actions might have been suboptimal. This is the credit assignment problem: which actions in a long chain actions deserve the credit for the final outcome.
+
 #### Advantages:
 - Very simple and intuitive
 - Model-Free
 
+An approach named [temporal-difference](https://en.wikipedia.org/wiki/Temporal_difference_learning) is used to fix disadvantages of Monte-Carlo method. It breaks down evaluation into action-action basis instead of episode-episode basis. It evaluates state-action pairs relative to the next state reached and the action taken from there. It ignores all subsequent rewards.
+
 ### SARSA
-Uses temporal-difference to fix disadvantages of Monte-Carlo method. Makes return estimates of a state-action pair match return estimates of later state-action pairs.
+Uses temporal difference to makes return estimates of a state-action pair match return estimates of later state-action pairs.
 
 $$
 Q(s, a) \Leftarrow Q(s, a) + \alpha (r_t + \gamma Q(s_{t+1}, a_{t+1}) - Q(s, a))
 $$
+
+The below image is from [here](https://tcnguyen.github.io/reinforcement_learning/sarsa_vs_q_learning.html)  
+<img width="976" height="379" alt="image" src="https://github.com/user-attachments/assets/b90d8d87-8f70-482e-9e5a-47f0466d2451" />
+
+This algorithm is an [on-policy](https://www.geeksforgeeks.org/machine-learning/on-policy-vs-off-policy-methods-reinforcement-learning/) algorithm. This means that the policy it uses to gather experiences is the same as the one it is trying to estimate. In this algorithm specifically, both the behavior and target policy is $Q_\pi$.
 
 ### Expected SARSA
 Same as SARSA but averages the estimates of the next state over all actions.
@@ -111,12 +127,23 @@ $$
 Q(s, a) \Leftarrow Q(s, a) + \alpha (r_t + \gamma \sum_{a} \pi(a | s_{t+1}) Q(s_{t+1}, a) - Q(s, a))
 $$
 
+This algorithm is also On-Policy that uses temporal difference.
+
 ### Q-Learning
 Same as SARSA but chooses the state-action pair which results in the best estimate as a target to move towards.
 
 $$
 Q(s, a) \Leftarrow Q(s, a) + \alpha (r_t + \gamma \max_{a}Q(s_{t+1}, a) - Q(s, a))
 $$
+
+The below image is from [here](https://tcnguyen.github.io/reinforcement_learning/sarsa_vs_q_learning.html)  
+<img width="970" height="343" alt="image" src="https://github.com/user-attachments/assets/a7c6f4e0-6988-4b7d-9cb7-b3797570fd90" />
+
+This is an [off-policy](https://www.geeksforgeeks.org/machine-learning/on-policy-vs-off-policy-methods-reinforcement-learning/) algorithm, which means the policy it is using to generate experiences is not the same as the one it is trying to estimate. In this algorithm specifically, the behavior policy is $Q_\pi$ while the the policy that is being estimated is $Q_*$.
+  
+Another important thing to note is that there is a cyclical dependence between the policy and the value function in the above algorithms: The policy tries to be greedy with respect to the value function and the value function tries to be consistent with the policy. This constant back and forth goes on until they converge to the optimal policy $\pi_\star$ and $Q_\star(s, a)$, which implies the Bellman Optimality Equation holds. This process is called [Generalized Policy Iteration](http://www.incompleteideas.net/book/ebook/node46.html).
+  
+A great resource to learn more about these algorithms is [this](https://distill.pub/2019/paths-perspective-on-value-learning/)
 
 ### Deep Q Networks (DQN)
 Instead of using a table for $Q_\pi$, DQN uses a neural network. So the $Q$ function can be denoted as $Q_\pi(s, a, \theta)$, where $\theta$ are the parameters of the neural network. This enables the use of continuous state spaces. The target of the neural network is defined as

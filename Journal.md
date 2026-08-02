@@ -227,6 +227,7 @@ WindNavScenario.reset_world_at = reset_world_at
 - I really need a way to make experimentation easier. This is because I want to learn the impact of hyperparamters on the final result.
 
 ### Todo for tomorrow
+- Update REINFORCE section of Theory wiki page
 - Add resources for policy gradient methods in Resources wikipage.
 - Learn about the [Policy Gradient Theorem](https://www.datacamp.com/tutorial/policy-gradient-theorem)
 - Learn about pytorch's autograd.

@@ -57,3 +57,7 @@ The agent does not have a model of the environment. It does not have an idea of 
 ### Replay Buffer
 ### Partially Observable Markov Decision Processes (POMDP)
 ### Episode
+### Exploration vs Exploitation
+### Credit Assignment Problem
+### World Model
+### Sample Efficieny

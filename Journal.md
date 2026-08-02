@@ -215,3 +215,21 @@ WindNavScenario.reset_world_at = reset_world_at
 - Plan for the upcoming week (papers to read, algos to implement etc).
 - If possible, learn about PPO and TRPO.
 - If possible, learn RL debugging.
+
+## 2 August, 2026
+### What I did
+- Implemented REINFORCE algorithm. Implementation can be found [here](https://github.com/kazurem/machina-learn/tree/main/RL/reinforce.ipynb).
+- Learnt about [Policy Collapse](https://www.emergentmind.com/topics/policy-entropy-collapse), [Entropy Regularization[(https://www.emergentmind.com/topics/entropy-regularization) and [Gradient Clipping](https://www.geeksforgeeks.org/deep-learning/understanding-gradient-clipping/).
+
+### Some thoughts
+- Policy Collapse is when a policy's entropy becomes low (deterministic) early in the learning. This is premature overconfidence and results in suboptimal policies which are volatile since they haven't explored much.
+- Policy collapse can be mitigated by Gradient Clipping (clipping the norm of the gradients to prevent explosive changes), Entropy Regularization (encouraging stochasticity -> encourage exploration by adding a entropy term to the optimization function) and small learning rates.
+- I really need a way to make experimentation easier. This is because I want to learn the impact of hyperparamters on the final result.
+
+### Todo for tomorrow
+- Add resources for policy gradient methods in Resources wikipage.
+- Learn about the [Policy Gradient Theorem](https://www.datacamp.com/tutorial/policy-gradient-theorem)
+- Learn about pytorch's autograd.
+- Plan for the upcoming week (papers to read, algos to implement etc).
+- If possible, learn about PPO and TRPO.
+- If possible, learn RL debugging.

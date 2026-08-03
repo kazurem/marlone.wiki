@@ -35,6 +35,7 @@ Massively parallel rigidbody physics simulation on accelerator hardware.
 Pyglet is a cross-platform windowing and multimedia library for Python, for developing games and other visually rich applications.
 ### [Github: MARL Papers](https://github.com/LantaoYu/MARL-Papers)
 Collection of MARL papers
+### [OpenAI Spinning Up: Important Deep RL papers](https://spinningup.openai.com/en/latest/spinningup/keypapers.html)
 ### [arXiv: Deep Reinforcement Learning for Swarm Systems](https://arxiv.org/pdf/1807.06613)
 ### [arXiv: Multi-agent Reinforcement Learning: A Comprehensive Survey](https://arxiv.org/pdf/2312.10256)
 ### [Reinforcement Learning: An Introduction by Sutton and Barto](https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf)

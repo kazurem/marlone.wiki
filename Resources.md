@@ -56,6 +56,11 @@ Good youtube channel for algorithmic implementations. He even has a series on im
 ### [Notes: REINFORCE algorithm](https://cs229.stanford.edu/notes2020fall/notes2020fall/cs229-notes14.pdf)
 ### [RL Handbook](https://rl-handbook.com/)
 Good quick reference material
+### Policy Gradient Theorem
+- [Youtube: Math](https://www.youtube.com/watch?v=k5AnU_zFkac)
+- [Youtube: Visual Intuition](https://www.youtube.com/watch?v=cQfOQcpYRzE)
+- [OpenAI Spinning Up](https://spinningup.openai.com/en/latest/algorithms/vpg.html)
+- [Standford Slides](https://web.stanford.edu/~ashlearn/RLForFinanceBook/PolicyGradient.pdf)
 
 ### RL Book Solutions:
 [Github](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction)  

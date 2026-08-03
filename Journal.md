@@ -234,3 +234,10 @@ WindNavScenario.reset_world_at = reset_world_at
 - Plan for the upcoming week (papers to read, algos to implement etc).
 - If possible, learn about PPO and TRPO.
 - If possible, learn RL debugging.
+
+## 3 August, 2026
+### What I did
+- Learnt about pytorch's autograd. [This](https://colab.research.google.com/drive/1rQybfQdOjzIP0Ulyu8gLQrkYl0at9qs4?usp=sharing) is the ipynb file.
+
+### Some thoughts
+- Implementing an autodiff engine in a low level programming language will be a enlightening experience.

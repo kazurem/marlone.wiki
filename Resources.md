@@ -40,8 +40,11 @@ Collection of MARL papers
 ### [Reinforcement Learning: An Introduction by Sutton and Barto](https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf)
 The main book of Reinforcement Learning.
 ### [Youtube: Implementing Deep Learning Papers]( https://www.youtube.com/watch?v=GJJc1t0rtSU)
-### [Youtube: PyTorch in 1 hour](https://www.youtube.com/watch?v=r1bquDz5GGA)
-### [Youtube: PyTorch 5 projects](https://www.youtube.com/watch?v=E0bwEAWmVEM)
+### [Pytorch](https://pytorch.org/)
+- [Youtube: PyTorch in 1 hour](https://www.youtube.com/watch?v=r1bquDz5GGA)
+- [Youtube: PyTorch 5 projects](https://www.youtube.com/watch?v=E0bwEAWmVEM)
+- [Youtube: Visual Intuition of Autograd](https://www.youtube.com/watch?v=MswxJw-8PvE)
+
 ### [Youtube: Quick RL Theory](https://www.youtube.com/watch?v=VnpRp7ZglfA)
 ### [Youtube: Intro to DQL]( https://www.youtube.com/watch?v=SgC6AZss478)
 ### [Youtube: RL Full ML Course](https://www.youtube.com/watch?v=ELE2_Mftqoc)

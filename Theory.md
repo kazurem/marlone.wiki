@@ -204,7 +204,7 @@ This gradient info is then used to update the parameters $\theta$ of the neural 
 Some notes
  - We are adding the $\alpha \nabla_\theta G_t log(\pi(A_t | S_t, \theta)$ instead of subtracting. This is because we are doing gradient ascent and not gradient descent.
 
-Do note that in practice, a single update is performed per episode. This update uses the gradient of the total loss of the episode.  
+Do note that in practice, a single update is performed per episode. This update uses the gradient of the total loss of the episode. This would be called **Batch REINFORCE**.  
 My implementation can be found here [here](https://github.com/kazurem/machina-learn/blob/main/RL/reinforce.ipynb).  
 There is a variant of this algorithm which reduces the variance of thid algorithm. It is called **Baseline REINFORCE**. It uses the following policy gradient update
 

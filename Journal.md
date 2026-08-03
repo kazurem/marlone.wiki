@@ -238,6 +238,8 @@ WindNavScenario.reset_world_at = reset_world_at
 ## 3 August, 2026
 ### What I did
 - Learnt about pytorch's autograd. [This](https://colab.research.google.com/drive/1rQybfQdOjzIP0Ulyu8gLQrkYl0at9qs4?usp=sharing) is the ipynb file.
+- Updated [REINFORCE section](https://github.com/kazurem/marlone/wiki/Theory#reinforce) in [Theory Wikipage](https://github.com/kazurem/marlone/wiki/Theory).
+- Added [resources](https://github.com/kazurem/marlone/wiki/Resources#policy-gradient-theorem) for policy gradient theorem.
 
 ### Some thoughts
 - Implementing an autodiff engine in a low level programming language will be a enlightening experience.

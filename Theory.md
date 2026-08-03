@@ -195,11 +195,25 @@ $$
 \nabla_\theta J(\pi_\theta) = E[\sum_{t=0}{\inf} \nabla_\theta ln(\pi_\theta(a_t | s_t)) \psi_t]
 $$
 
-This gradient info is then used to update the parameters $\theta$ of the neural network. The function $\psi_t$ is called the advantage function and informs the gradient update on how much a particular action's probability should be increased or decreased. It can be represented in many different ways ($G_t$, $Q(s, a) - V(s)$, $r_t, etc) but the best and most commonly used is the [Generalized Advantage Estimate](https://arxiv.org/pdf/1506.02438).
+This gradient info is then used to update the parameters $\theta$ of the neural network. The function $\psi_t$ is called the advantage function and informs the gradient update on how much a particular action's probability should be increased or decreased. It can be represented in many different ways ($G_t$, $Q(s, a) - V(s)$, $r_t$, etc) but the best and most commonly used is the [Generalized Advantage Estimate](https://arxiv.org/pdf/1506.02438).
 
 ## Policy Gradient Theorem
 ## Algorithms
 ### REINFORCE
+![algo pic](https://preview.redd.it/update-reinforce-algorithm-step-wise-or-episode-wise-v0-b8vbojys3gv31.png?width=1628&format=png&auto=webp&s=cc0db14ede1838f72aaf0cda5500c516500b211f)  
+Some notes
+ - We are adding the $\alpha \nabla_\theta G_t log(\pi(A_t | S_t, \theta)$ instead of subtracting. This is because we are doing gradient ascent and not gradient descent.
+
+Do note that in practice, a single update is performed per episode. This update uses the gradient of the total loss of the episode.  
+My implementation can be found here [here](https://github.com/kazurem/machina-learn/blob/main/RL/reinforce.ipynb).  
+There is a variant of this algorithm which reduces the variance of thid algorithm. It is called **Baseline REINFORCE**. It uses the following policy gradient update
+
+$$
+\theta_{t+1} = \theta_t + \alpha \nabla_\theta log(\pi(A_t | S_t) (G_t - b)
+$$
+
+where $b$ is a baseline value, typicall $V(s)$. Obviously, we'll need another function approximator to approximate $V(s)$. In practice, this means there will be two neural networks, one for the policy and one for the value. The policy will choose actions and the value will inform how good that action is and gives feedback. This makes learning mores stable (why?) and faster by reducing random mistakes (aren't random mistakes imp for exploration?). This architecture of one policy net (actor) and one value net (critic) is called the [Action-Critic Architecture](https://en.wikipedia.org/wiki/Actor-critic_algorithm).
+
 ### TRPO
 ### PPO
 

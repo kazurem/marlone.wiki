@@ -219,7 +219,7 @@ WindNavScenario.reset_world_at = reset_world_at
 ## 2 August, 2026
 ### What I did
 - Implemented REINFORCE algorithm. Implementation can be found [here](https://github.com/kazurem/machina-learn/tree/main/RL/reinforce.ipynb).
-- Learnt about [Policy Collapse](https://www.emergentmind.com/topics/policy-entropy-collapse), [Entropy Regularization[(https://www.emergentmind.com/topics/entropy-regularization) and [Gradient Clipping](https://www.geeksforgeeks.org/deep-learning/understanding-gradient-clipping/).
+- Learnt about [Policy Collapse](https://www.emergentmind.com/topics/policy-entropy-collapse), [Entropy Regularization](https://www.emergentmind.com/topics/entropy-regularization) and [Gradient Clipping](https://www.geeksforgeeks.org/deep-learning/understanding-gradient-clipping/).
 
 ### Some thoughts
 - Policy Collapse is when a policy's entropy becomes low (deterministic) early in the learning. This is premature overconfidence and results in suboptimal policies which are volatile since they haven't explored much.

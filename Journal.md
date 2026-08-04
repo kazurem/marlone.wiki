@@ -243,3 +243,24 @@ WindNavScenario.reset_world_at = reset_world_at
 
 ### Some thoughts
 - Implementing an autodiff engine in a low level programming language will be a enlightening experience.
+
+## 4 August, 2026
+### What I did
+- Implemented **PPO** algorithm. Implementation can be found [here](https://github.com/kazurem/machina-learn/blob/main/RL/ppo.ipynb).
+- Learnt about the **Policy Gradient Theorem**.
+- Read the [PPO Paper](https://arxiv.org/abs/1707.06347) again and noticed a slight increase in comprehension compared to before.
+
+### Some thoughts
+- All policy gradient algorithms use the **Policy Gradient Algorithm** to guarantee the maximization of objective function. The policy gradient states
+
+$$
+\nabla_\theta J(\theta) \propto \sum_{s}\mu(s)\sum_{a} q_\pi(s, a)\pi(a|s, \theta)
+$$
+
+where $J(\theta)$ is the objective function (the performance measure of the policy), $\mu(s)$ is the probability of being in a state under the current policy, $q_\pi(s, a)$ is the state-action value function and $\pi(a | s, \theta)$ is the policy. The theorem is saying the gradient vector (direction of ascent) of the function $J(\theta)$ is proportional to the expression on the right. The expression on the right is basically a big weighted average of theta directions that make high return actions more maximally more likely. This theorem basically means that if a function approximates this direction, it'll approximately optimize the objective. 
+- Actor-Critic methods are sensitive to slight perturbations. To mitigate this, PPO clips the objective function so that each gradient step isn't too big. PPO is also simple to implement compared to TRPO and can generalize better.
+- The upcoming friday, saturday and sunday, I intent to implement DDPG. I also intent to understand MAPPO and MADDPG. I'll maybe implement them if I have time but the focus will be more on importing them and then testing them out.
+
+### Todo for tomorrow
+- Refine and revise understanding of all the RL concepts learned till now. Improve the wiki pages and revisit the algorithmic implementations.
+- Print the DDPG and MADDPG papers.

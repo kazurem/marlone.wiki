@@ -264,3 +264,24 @@ where $J(\theta)$ is the objective function (the performance measure of the poli
 ### Todo for tomorrow
 - Refine and revise understanding of all the RL concepts learned till now. Improve the wiki pages and revisit the algorithmic implementations.
 - Print the DDPG and MADDPG papers.
+
+## 5-9 August, 2026
+### What I did
+- Watched the [Reinforcement Learning by the Book Playlist](https://www.youtube.com/playlist?list=PLzvYlJMoZ02Dxtwe-MmH4nOB5jYlMGBjr).
+- Watched [Nuts and Bolts of Deep RL Research](https://www.youtube.com/watch?app=desktop&v=8EcdaCk9KaQ).
+- Read this phenomenal blog on [Why RL doesn't work yet](https://www.alexirpan.com/2018/02/14/rl-hard.html).
+- Got to explore more pytorch's features.
+
+### Some thoughts
+- The RL playlist was a overview of the book [Introduction to RL - Sutton and Barto](https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf). I'll read it after the internship.
+- Policy Gradient Theorem is the basis of the Policy Gradient Methods.
+- I figure I should have general knowledge about some other subfields like Bayesian RL, Distributional RL, Inverse RL and Imitation Learning before the internship ends.
+- The RL playlist was enlightening especially regarding the derivation of the Belmann Equations and how they can be solved using Policy and Value iteration.
+- RL is just... calculation of expectations of things.
+
+### Todo for tomorrow
+- Reward function design.
+- Populate `info()` function of the environment.
+- Add battery level to the observation (because agent observes it's own battery level).
+- Learn MAPPO algorithm using blackbox method and play around withit first before using it or the project's environment.
+- Design the logging and experimentation system.

@@ -73,3 +73,7 @@ The agent does not have a model of the environment. It does not have an idea of 
 ### Centralized Training Decentralized Execution (CTDE)
 ### Parameter Sharing
 ### Actor-Critic
+### Inverse RL
+### Imitation RL
+### Bayesian RL
+### Distributional RL

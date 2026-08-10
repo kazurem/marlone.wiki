@@ -4,7 +4,7 @@ This is the file which will be used to keep track of all the terms I encounter w
 ### Metaheuristics  
 A metaheuristic is a higher-level procedure or heuristic designed to find, generate, tune, or select a heuristic (partial search algorithm) that may provide a sufficiently good solution to an optimization problem or a machine learning problem, especially with incomplete or imperfect information or limited computation capacity. [Wikipedia](https://en.wikipedia.org/wiki/Metaheuristic) 
    
-### Holonomic Constraint 
+### Holonomic Agent
 Relations between the position variables (and possibly time) that can be expressed in the following form:
   
 <img width="251" height="52" alt="screenshot_20260713_211840" src="https://github.com/user-attachments/assets/a3c8e453-9811-4f7a-bc62-78f4b3d301e4" />
@@ -12,7 +12,15 @@ Relations between the position variables (and possibly time) that can be express
 For example, the motion of a particle constrained to lie on the surface of a sphere is subject to a holonomic constraint. [Wikipedia](https://en.wikipedia.org/wiki/Holonomic_constraints).  
 I guess lagrange multipliers work on these constraints too?  
 
-  
+### Holonomic Robot
+An omnidirectional robot which can move in any direction from any orientation.
+
+### Differential Drive Robot
+A mobile robot that moves using two separately driven wheel placed on opposite sides of its body. It steers by changing the relative speed and direction of the wheels. This is robot is non-holonomic as it can't move sideways before steering first.
+
+### Car Robot
+Different from differential drive as a car uses a single motor and a mechanical differential to make tires rotate at different speeds during turns while differential drive robots have independent motors for each tire which they can use to change the relative speed of the tires for spinning.
+
 ### Hardware Acceleration
 Hardware acceleration is the use of computer hardware, known as a hardware accelerator, to perform specific functions faster than can be done by software running on a general-purpose central processing unit (CPU). [Wikipedia](https://en.wikipedia.org/wiki/Hardware_acceleration)  
   

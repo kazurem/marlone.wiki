@@ -58,6 +58,7 @@ The agent does not have a model of the environment. It does not have an idea of 
 ### Policy Gradient Methods
 ### Proximal Policy Optimization (PPO)
 ### Multi Agent Proximal Policy Optimization (MAPPO)
+### Independent Proximal Policy Optimization (IPPO)
 ### Deep Deterministic Policy Gradient (DDPG)
 ### Multi Agent Deep Deterministic Policy Gradient (MADDPG)
 ### Deep Q Network (DQN)
@@ -68,4 +69,7 @@ The agent does not have a model of the environment. It does not have an idea of 
 ### Exploration vs Exploitation
 ### Credit Assignment Problem
 ### World Model
-### Sample Efficieny
+### Sample Efficiency
+### Centralized Training Decentralized Execution (CTDE)
+### Parameter Sharing
+### Actor-Critic

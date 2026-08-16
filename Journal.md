@@ -285,3 +285,16 @@ where $J(\theta)$ is the objective function (the performance measure of the poli
 - Add battery level to the observation (because agent observes it's own battery level).
 - Learn MAPPO algorithm using blackbox method and play around withit first before using it or the project's environment.
 - Design the logging and experimentation system.
+
+## 10-16 August, 2026
+### What I did
+- Tried to debug tensor dimensionality issues. They were grueling to handle.
+- Tried to make reward function work for constrained target search but failed horribly.
+- I determiend the initial goal was too hard to accomplish at once so I first tried to solve a simpler problem: Navigation towards target while avoiding obstacles. I achieved partial success in this.
+
+### Some thoughts
+- It seems I had horribly overestimated my ability to handle too much complexity at once. The agents kept [reward hacking](https://en.wikipedia.org/wiki/Reward_hacking). The change-evaluate feedback loop was slow since RL training is slow. 
+
+
+## Final Words
+Regardless of how this project went, I learnt alot. I gained a tremendous amount of experience in the RL field in a short period of time. I will come back to this project once I have gained a little bit more expertise in pytorch, RL libaries and theoretical knowledge.
